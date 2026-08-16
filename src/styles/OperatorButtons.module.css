@@ -1,0 +1,41 @@
+.button-suma {
+    grid-row-start: 3;
+    grid-column-start: 4;
+}
+
+.button-resta {
+    grid-row-start: 2;
+    grid-column-start: 4;
+}
+
+.button-multiplicacion {
+    grid-row-start: 1;
+    grid-column-start: 4;
+}
+
+.button-division {
+    grid-row-start: 1;
+    grid-column-start: 3;
+}
+
+.button-punto {
+    grid-row-start: 5;
+    grid-column-start: 3;
+}
+
+.button-igual {
+    grid-row-start: 4;
+    grid-row-end: span 5;
+    grid-column-start: 4;
+    margin-bottom: 1.5rem;
+}
+
+.button-del {
+    grid-row-start: 1;
+    grid-column-start: 2;
+}
+
+.button-ac {
+    grid-row-start: 1;
+    grid-column-start: 1;
+}
